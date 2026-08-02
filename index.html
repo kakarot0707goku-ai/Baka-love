@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My BAKA ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#090909,#170012,#2b0038);
+color:white;
+}
+
+.container{
+text-align:center;
+padding:30px;
+width:90%;
+max-width:700px;
+z-index:2;
+}
+
+h1{
+font-family:Cinzel,serif;
+font-size:42px;
+color:#ff4d9e;
+text-shadow:0 0 20px #ff4d9e;
+margin-bottom:20px;
+}
+
+#text{
+font-size:20px;
+line-height:1.8;
+min-height:220px;
+}
+
+button{
+margin-top:30px;
+padding:15px 40px;
+font-size:18px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:#ff2d75;
+color:white;
+transition:.4s;
+box-shadow:0 0 20px #ff2d75;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 40px #ff2d75;
+}
+
+.petal{
+position:absolute;
+width:10px;
+height:10px;
+background:#ff7ac3;
+border-radius:50%;
+opacity:.8;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh);
+}
+100%{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🖤 To My BAKA 🖤</h1>
+
+<p id="text"></p>
+
+<button onclick="love()">Touch My Heart ❤️</button>
+</div>
+
+<script>
+
+const msg=`Even when life gets busy and we barely get time to talk...
+
+I miss you more than words can ever express.
+
+Every notification makes me hope it's you.
+
+Every quiet moment reminds me of your smile.
+
+You are my peace.
+
+You are my favorite person.
+
+You are everything to me.
+
+Forever Yours ❤️`;
+
+let i=0;
+
+function type(){
+
+if(i<msg.length){
+
+document.getElementById("text").innerHTML+=msg.charAt(i);
+
+i++;
+
+setTimeout(type,45);
+
+}
+
+}
+
+type();
+
+function love(){
+
+alert("Mission Complete ❤️\n\nThe Villainess has successfully stolen my heart forever.\n\nI Love You, BAKA ❤️");
+
+}
+
+for(let i=0;i<60;i++){
+
+let p=document.createElement("div");
+
+p.className="petal";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=(5+Math.random()*5)+"s";
+
+p.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(p);
+
+}
+
+</script>
+
+</body>
+</html>
+<audio id="bgMusic" autoplay loop>
+  <source src="Christina_Perri_-_Thousand_years_(mp3.pm).mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function() {
+  const music = document.getElementById("bgMusic");
+  music.play().catch(() => {
+    document.body.addEventListener("click", () => {
+      music.play();
+    }, { once: true });
+  });
+};
+</script>
